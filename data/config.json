@@ -1,0 +1,15 @@
+{
+    "logChannel": null,
+    "modLogChannel": null,
+    "welcomeChannel": null,
+    "announcementChannel": null,
+    "staffRole": null,
+    "adminRole": null,
+    "autoMod": {
+        "enabled": false,
+        "antiSpam": true,
+        "antiInvite": true,
+        "antiLinks": false,
+        "badWords": true
+    }
+}
